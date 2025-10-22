@@ -1,0 +1,39 @@
+[0.422s] Invoking command in '/home/ali-elkashef/ros_ws/src/points_pub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ali-elkashef/ros_ws/build/points_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/points_pub build --build-base /home/ali-elkashef/ros_ws/build/points_pub/build install --record /home/ali-elkashef/ros_ws/build/points_pub/install.log --single-version-externally-managed install_data
+[0.567s] running egg_info
+[0.567s] creating ../../build/points_pub/points_pub.egg-info
+[0.576s] writing ../../build/points_pub/points_pub.egg-info/PKG-INFO
+[0.576s] writing dependency_links to ../../build/points_pub/points_pub.egg-info/dependency_links.txt
+[0.576s] writing entry points to ../../build/points_pub/points_pub.egg-info/entry_points.txt
+[0.576s] writing requirements to ../../build/points_pub/points_pub.egg-info/requires.txt
+[0.576s] writing top-level names to ../../build/points_pub/points_pub.egg-info/top_level.txt
+[0.576s] writing manifest file '../../build/points_pub/points_pub.egg-info/SOURCES.txt'
+[0.593s] reading manifest file '../../build/points_pub/points_pub.egg-info/SOURCES.txt'
+[0.594s] writing manifest file '../../build/points_pub/points_pub.egg-info/SOURCES.txt'
+[0.594s] running build
+[0.594s] running build_py
+[0.594s] creating /home/ali-elkashef/ros_ws/build/points_pub/build
+[0.594s] creating /home/ali-elkashef/ros_ws/build/points_pub/build/lib
+[0.594s] creating /home/ali-elkashef/ros_ws/build/points_pub/build/lib/points_pub
+[0.594s] copying points_pub/__init__.py -> /home/ali-elkashef/ros_ws/build/points_pub/build/lib/points_pub
+[0.594s] copying points_pub/points_pub.py -> /home/ali-elkashef/ros_ws/build/points_pub/build/lib/points_pub
+[0.594s] running install
+[0.598s] running install_lib
+[0.608s] creating /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub
+[0.608s] copying /home/ali-elkashef/ros_ws/build/points_pub/build/lib/points_pub/__init__.py -> /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub
+[0.608s] copying /home/ali-elkashef/ros_ws/build/points_pub/build/lib/points_pub/points_pub.py -> /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub
+[0.608s] byte-compiling /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub/__init__.py to __init__.cpython-312.pyc
+[0.608s] byte-compiling /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub/points_pub.py to points_pub.cpython-312.pyc
+[0.609s] running install_data
+[0.609s] creating /home/ali-elkashef/ros_ws/install/points_pub/share/ament_index
+[0.609s] creating /home/ali-elkashef/ros_ws/install/points_pub/share/ament_index/resource_index
+[0.609s] creating /home/ali-elkashef/ros_ws/install/points_pub/share/ament_index/resource_index/packages
+[0.609s] copying resource/points_pub -> /home/ali-elkashef/ros_ws/install/points_pub/share/ament_index/resource_index/packages
+[0.609s] copying package.xml -> /home/ali-elkashef/ros_ws/install/points_pub/share/points_pub
+[0.609s] creating /home/ali-elkashef/ros_ws/install/points_pub/share/points_pub/launch
+[0.609s] copying launch/points_pub.launch.py -> /home/ali-elkashef/ros_ws/install/points_pub/share/points_pub/launch
+[0.609s] running install_egg_info
+[0.620s] Copying ../../build/points_pub/points_pub.egg-info to /home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages/points_pub-0.0.0-py3.12.egg-info
+[0.621s] running install_scripts
+[0.683s] Installing points_pub script to /home/ali-elkashef/ros_ws/install/points_pub/lib/points_pub
+[0.683s] writing list of installed files to '/home/ali-elkashef/ros_ws/build/points_pub/install.log'
+[0.699s] Invoked command in '/home/ali-elkashef/ros_ws/src/points_pub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ali-elkashef/ros_ws/build/points_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ali-elkashef/ros_ws/install/points_pub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/points_pub build --build-base /home/ali-elkashef/ros_ws/build/points_pub/build install --record /home/ali-elkashef/ros_ws/build/points_pub/install.log --single-version-externally-managed install_data

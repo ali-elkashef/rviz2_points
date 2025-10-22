@@ -1,0 +1,2 @@
+[console_scripts]
+points_pub = points_pub.points_pub:main
